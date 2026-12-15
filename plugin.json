@@ -1,0 +1,14 @@
+{
+ "$schema":"https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+ "name":"traceframe","version":"1.0.0",
+ "description":"Inspect a visual reference, trace evidence and build a staged, tested recreation.",
+ "author":{"name":"Traceframe"},
+ "extensions":{"com.openai":{"interface":{
+ "displayName":"Traceframe","shortDescription":"Trace and rebuild interfaces",
+ "longDescription":"Inspect screenshots, recordings, image sets and live pages in a code workspace. Trace claims to evidence, build runnable stages and compare rendered states.",
+ "developerName":"Traceframe","category":"Productivity","capabilities":["Interactive"],
+ "logo":"./assets/light.svg","logoDark":"./assets/dark.svg","composerIcon":"./assets/light.svg","composerIconDark":"./assets/dark.svg",
+ "brandColor":"#00685D","brandColorDark":"#67F5CC",
+ "defaultPrompt":"Inspect this reference, cite the evidence, rebuild it in stages and compare the results."
+ }}}
+}

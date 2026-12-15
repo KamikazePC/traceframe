@@ -1,0 +1,18 @@
+{
+  "inputs": [
+    "4a03228d9bce5af0fae8cb8181feaef1adcc31418cb3beb17deef1295bd1bcab",
+    "4a03228d9bce5af0fae8cb8181feaef1adcc31418cb3beb17deef1295bd1bcab"
+  ],
+  "size": [
+    560,
+    300
+  ],
+  "changed": 0,
+  "bbox": null,
+  "mean_absolute_RGBA": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ]
+}

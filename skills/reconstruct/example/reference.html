@@ -1,0 +1,12 @@
+<!doctype html><meta charset=utf-8><title>Field recording</title>
+<style>
+body{margin:0;height:100vh;background:#e6eee9;display:grid;place-items:center}
+label{background:#112e2a;color:white;border-radius:24px;padding:32px;display:flex;align-items:center;gap:48px;font:600 24px Arial;cursor:pointer}
+input{appearance:none;margin:0;width:72px;height:40px;border-radius:20px;background:#506b63;cursor:pointer}
+input:checked{background:#67f5cc}
+input:focus-visible{outline:3px solid white;outline-offset:4px}
+i{position:absolute;pointer-events:none;width:32px;height:32px;border-radius:50%;background:white;left:4px;top:4px;transition:transform 400ms cubic-bezier(.2,.7,.3,1)}
+span{display:flex;position:relative}
+input:checked+i{transform:translateX(32px)}
+</style>
+<label>Live monitor<span><input type=checkbox><i></i></span></label>

@@ -1,0 +1,129 @@
+[
+  {
+    "kind": "fact",
+    "text": "The reference centres a flex label in a grid. The panel has 32 CSS px padding, a 48 px gap and a 24 px corner radius. Its font declaration requests Arial at 600 and 24 px.",
+    "sources": [
+      "reference.html#L3",
+      "reference.html#L4",
+      "original/0.json#/nodes/1/styles"
+    ]
+  },
+  {
+    "kind": "fact",
+    "text": "The label wraps a checkbox and a separate circular knob. The 72 \u00d7 40 track switches from #506b63 to #67f5cc. The knob is a styled element.",
+    "sources": [
+      "reference.html#L12",
+      "reference.html#L5",
+      "reference.html#L6",
+      "reference.html#L8",
+      "original/2.json#/nodes/3/styles/backgroundColor"
+    ]
+  },
+  {
+    "kind": "fact",
+    "text": "Click changed checked to true. Space on the focused input returned it to false. The checked selector moves the adjacent knob while the track changes immediately.",
+    "sources": [
+      "original/0.json#/nodes/3/checked",
+      "original/1.json#/action",
+      "original/2.json#/nodes/3/checked",
+      "original/3.json#/action",
+      "original/4.json#/nodes/3/checked",
+      "reference.html#L10",
+      "reference.html#L6"
+    ],
+    "mechanism": true,
+    "docs": [
+      "https://drafts.csswg.org/selectors-4/#checked",
+      "https://drafts.csswg.org/selectors-4/#adjacent-sibling-combinators"
+    ]
+  },
+  {
+    "kind": "fact",
+    "text": "Chromium recorded a CSS transform transition from none to translateX(32px) with zero delay, 400 ms duration and cubic-bezier(.2,.7,.3,1).",
+    "sources": [
+      "original/1.json#/animations/0",
+      "reference.html#L8"
+    ],
+    "mechanism": true,
+    "docs": [
+      "https://drafts.csswg.org/css-transitions-2/#the-CSSTransition-interface",
+      "https://drafts.csswg.org/css-easing-1/#cubic-bezier-easing-functions"
+    ]
+  },
+  {
+    "kind": "fact",
+    "text": "Within the track crop the centre of opaque white pixels shifts 32 image pixels to the right.",
+    "sources": [
+      "track.json#/box",
+      "track.json#/frames/0",
+      "track.json#/frames/1"
+    ]
+  },
+  {
+    "kind": "inference",
+    "confidence": "low",
+    "text": "The designer may have used an 8 px spacing scale.",
+    "why": "Both measured panel spacings divide by eight. Two spacings are weak evidence of a system.",
+    "alternatives": [
+      "a 4 px scale",
+      "individually chosen distances"
+    ],
+    "sources": [
+      "original/0.json#/nodes/1/styles/padding",
+      "original/0.json#/nodes/1/styles/gap"
+    ]
+  },
+  {
+    "kind": "unknown",
+    "text": "The authoring tool, upstream framework and actual rendered font face remain unverified. No gesture-specific or scroll-specific behavior was tested.",
+    "sources": [
+      "reference.html#L12",
+      "original/0.json#/nodes/1/styles/fontFamily",
+      "actions.json#/0"
+    ]
+  },
+  {
+    "kind": "choice",
+    "text": "Reserve the track space first. Add an input with a separate knob, then animate only the transform. The 32 px travel equals track width minus knob width and two 4 px insets.",
+    "sources": [
+      "stages.json#/1",
+      "stages.json#/2",
+      "stages.json#/3",
+      "reference.html#L5",
+      "reference.html#L8"
+    ]
+  },
+  {
+    "kind": "comparison",
+    "text": "Zero changed pixels at 560 \u00d7 300 and DPR 1 for initial, clicked and keyboard-return states.",
+    "why": "The measured dimensions, colours and focus styling were reproduced in the same browser. This comparison covers only these captures.",
+    "sources": [
+      "original/0.json#/viewport",
+      "check0/diff.json#/changed",
+      "check2/diff.json#/changed",
+      "check4/diff.json#/changed"
+    ]
+  },
+  {
+    "kind": "comparison",
+    "text": "Forward and reverse timing objects and keyframes match. Intermediate pixel equality was not tested.",
+    "why": "Both controls use the same transition parameters. Screenshots were taken asynchronously.",
+    "sources": [
+      "original/1.json#/animations/0",
+      "rebuild/1.json#/animations/0",
+      "original/3.json#/animations/0",
+      "rebuild/3.json#/animations/0"
+    ]
+  },
+  {
+    "kind": "comparison",
+    "text": "The rebuild uses a b element in place of i and min-height in place of height.",
+    "why": "I chose separate markup for the decorative knob and allowed the canvas to grow for short screens. Short viewport behavior remains untested.",
+    "sources": [
+      "reference.html#L3",
+      "reference.html#L12",
+      "stages.json#/0/css",
+      "stages.json#/2/body"
+    ]
+  }
+]
