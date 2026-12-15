@@ -23,3 +23,7 @@ python -B skills/reconstruct/scripts/test.py
 ```
 
 See the [full guide](skills/reconstruct/README.md) for supported inputs, commands, limitations and primary references. Review captures for sensitive data before sharing them.
+
+## License
+
+[MIT License](LICENSE) © 2026 KamikazePC.
